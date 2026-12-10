@@ -7,7 +7,7 @@ public class PlayerMovementController : MonoBehaviour
     public Transform body;
     [SerializeField] private string groundTag = "Ground";
     [SerializeField] private bar oxygenBar;
-    [SerializeField] public bool IsGrounded { get; private set; } = true;
+    public bool IsGrounded { get; private set; } = true;
     public bool IsWater { get; private set; }
 
     Rigidbody rb;
