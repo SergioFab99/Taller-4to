@@ -227,19 +227,11 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 3
       objectReference: {fileID: 0}
-    - target: {fileID: 1455013770451476450, guid: 8b9caaabd4070e548ba773f1d114ecf8, type: 3}
-      propertyPath: m_Layer
-      value: 3
-      objectReference: {fileID: 0}
     - target: {fileID: 1502641733966018695, guid: 8b9caaabd4070e548ba773f1d114ecf8, type: 3}
       propertyPath: m_Layer
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 1682405286388000703, guid: 8b9caaabd4070e548ba773f1d114ecf8, type: 3}
-      propertyPath: m_Layer
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 1805616481977789989, guid: 8b9caaabd4070e548ba773f1d114ecf8, type: 3}
       propertyPath: m_Layer
       value: 3
       objectReference: {fileID: 0}
@@ -288,7 +280,9 @@ PrefabInstance:
       value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 1805616481977789989, guid: 8b9caaabd4070e548ba773f1d114ecf8, type: 3}
+    - {fileID: 1455013770451476450, guid: 8b9caaabd4070e548ba773f1d114ecf8, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 8b9caaabd4070e548ba773f1d114ecf8, type: 3}
       insertIndex: -1

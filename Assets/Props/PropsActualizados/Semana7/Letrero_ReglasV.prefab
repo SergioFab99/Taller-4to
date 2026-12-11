@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &8058280730541577346
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+      propertyPath: m_Name
+      value: "Letrero_ReglasV"
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: -7918970419433318700, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+    - {fileID: 3885430884117019264, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+    - {fileID: 4414478851943045657, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+    - {fileID: -8836858590698373352, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+    - {fileID: 1090537010606536727, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+    - {fileID: 789409844390600799, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+    - {fileID: 8250870073385389688, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+    - {fileID: -2435556409868984890, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+    - {fileID: 7783696012671495094, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+    - {fileID: 5391619472120006178, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+    - {fileID: -1163520112325786064, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+    - {fileID: 7953917195163909174, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+    - {fileID: -9042957515611718667, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7b2321b0bd0d9684b8db3b15860e004e, type: 3}

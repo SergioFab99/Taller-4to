@@ -9,6 +9,7 @@ public class PlayerMovementController : MonoBehaviour
     [SerializeField] private bar oxygenBar;
     public bool IsGrounded { get; private set; } = true;
     public bool IsWater { get; private set; }
+    internal Transform SupportingSurface => IsGrounded ? currentPlatform : null;
 
     Rigidbody rb;
     Transform currentPlatform;

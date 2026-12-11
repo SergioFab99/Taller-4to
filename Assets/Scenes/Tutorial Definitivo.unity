@@ -797,7 +797,8 @@ PrefabInstance:
       value: Ground
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: -5054725307301150358, guid: 89acce18cde78a34a9985fa7911f91a1, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 89acce18cde78a34a9985fa7911f91a1, type: 3}
       insertIndex: -1
@@ -29367,6 +29368,8 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: -5740589449282706265, guid: 2d419d38a59c57b45919fb54a16ce7a8, type: 3}
+    - {fileID: -3458447245542026308, guid: 2d419d38a59c57b45919fb54a16ce7a8, type: 3}
+    - {fileID: -7402088546128993987, guid: 2d419d38a59c57b45919fb54a16ce7a8, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 6850659207448847072, guid: 2d419d38a59c57b45919fb54a16ce7a8, type: 3}
       insertIndex: -1
@@ -105434,7 +105437,8 @@ PrefabInstance:
       value: Ground
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: -5054725307301150358, guid: 89acce18cde78a34a9985fa7911f91a1, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 89acce18cde78a34a9985fa7911f91a1, type: 3}
       insertIndex: -1
@@ -108117,7 +108121,8 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2100000, guid: d649380d40c47ce41982a0dc918be9b4, type: 2}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: -4593523625549660398, guid: 71b98360eede3a94795d8a695656f42f, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 71b98360eede3a94795d8a695656f42f, type: 3}
       insertIndex: -1
@@ -109485,6 +109490,8 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: -5740589449282706265, guid: 2d419d38a59c57b45919fb54a16ce7a8, type: 3}
+    - {fileID: -3458447245542026308, guid: 2d419d38a59c57b45919fb54a16ce7a8, type: 3}
+    - {fileID: -7402088546128993987, guid: 2d419d38a59c57b45919fb54a16ce7a8, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 6850659207448847072, guid: 2d419d38a59c57b45919fb54a16ce7a8, type: 3}
       insertIndex: -1
