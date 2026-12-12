@@ -1,4 +1,6 @@
 using UnityEngine;
+using GameJolt.API;
+using UnityEngine.SceneManagement;
 
 [RequireComponent(typeof(Rigidbody))]
 public class PlayerMovementController : MonoBehaviour
@@ -7,6 +9,7 @@ public class PlayerMovementController : MonoBehaviour
     public Transform body;
     [SerializeField] private string groundTag = "Ground";
     [SerializeField] private bar oxygenBar;
+    private int jump = 0;
     public bool IsGrounded { get; private set; } = true;
     public bool IsWater { get; private set; }
     internal Transform SupportingSurface => IsGrounded ? currentPlatform : null;
@@ -55,6 +58,7 @@ public class PlayerMovementController : MonoBehaviour
             rb.linearVelocity = Vector3.zero;
             rb.AddForce(direction * force, ForceMode.Impulse);
             IsGrounded = false;
+            jump++;
             currentPlatform = null;
         }
     }
